@@ -1,0 +1,23 @@
+{
+    "name": "genproframework/contracts",
+    "description": "GenPro Framework Contracts & Interfaces",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Najib Wahid",
+            "email": "najib@genpro.my"
+        }
+    ],
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "GenProFramework\\Contracts\\": "src/Contracts/",
+            "GenProFramework\\Abstracts\\": "src/Abstract/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
